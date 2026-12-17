@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrutika Ramesh Padatari — Biodata & Resume</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- html2pdf.js for direct PDF export -->
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"
+    defer
+  ></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Floating Page Navigation -->
+  <header class="top-nav">
+    <button type="button" class="nav-tab active" id="tab-biodata" onclick="switchView('biodata')">
+      1. Biodata
+    </button>
+    <button type="button" class="nav-tab" id="tab-resume" onclick="switchView('resume')">
+      2. Resume
+    </button>
+  </header>
+
+  <!-- ==================== PAGE 1: BIODATA ==================== -->
+  <main id="view-biodata" class="view-panel active">
+    <div class="biodata-shell">
+      <section class="biodata-card">
+        <span class="eyebrow-pill">Biodata</span>
+
+        <!-- Centered Local Portrait (photo.jpg) -->
+        <div class="portrait-box">
+          <div class="portrait-ring">
+            <div class="portrait-inner">
+              <img
+                src="photo.jpg"
+                alt="Shrutika Ramesh Padatari"
+                onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+              />
+              <div class="portrait-fallback" id="avatar-fallback">SP</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Centered Name & Concise Personal Information Below Photo -->
+        <h1 class="bio-title">Shrutika Ramesh Padatari</h1>
+        <p class="bio-subtitle">
+          B.E. Computer Science &amp; Engineering • Belagavi, Karnataka
+        </p>
+
+        <div class="accent-bar"></div>
+
+        <div class="concise-info">
+          <div class="info-row">
+            <span class="info-key">Date of Birth</span>
+            <div class="info-val">17 April 2006</div>
+          </div>
+
+          <div class="info-row">
+            <span class="info-key">Languages</span>
+            <div class="info-val">English, Kannada, Hindi</div>
+          </div>
+
+          <div class="info-row">
+            <span class="info-key">Phone</span>
+            <div class="info-val">+91 99806 61858</div>
+          </div>
+
+          <div class="info-row">
+            <span class="info-key">Email</span>
+            <div class="info-val">shrutikapadatari@gmail.com</div>
+          </div>
+
+          <div class="info-row">
+            <span class="info-key">Address</span>
+            <div class="info-val">
+              Kankanawadi, Raybag, Dist. Belagavi, Karnataka 591222
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View Resume Button below Biodata -->
+      <div class="cta-row">
+        <button type="button" class="btn-primary" onclick="switchView('resume')">
+          <span>View Resume</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== PAGE 2: RESUME ==================== -->
+  <section id="view-resume" class="view-panel">
+    <div class="resume-shell">
+      <div class="resume-paper">
+        <article id="resume-document">
+          <!-- Resume Header -->
+          <header class="res-header">
+            <div>
+              <h1 class="res-name">Shrutika Ramesh Padatari</h1>
+              <p class="res-role">
+                Computer Science &amp; Engineering Student • Full-Stack &amp; AI Developer
+              </p>
+            </div>
+            <div class="res-contact">
+              <div>shrutikapadatari@gmail.com</div>
+              <div>+91 99806 61858</div>
+              <div>Belagavi, Karnataka 591222</div>
+            </div>
+          </header>
+
+          <!-- Summary -->
+          <div class="res-section">
+            <h2 class="res-section-title">Professional Summary</h2>
+            <p class="res-summary">
+              Computer Science and Engineering student at Maratha Mandal's Engineering College, Belagavi (VTU), experienced in building full-stack web applications, Flask backends, and AI-powered workflow tools. Proven hackathon builder focused on clean UI/UX design, structured database architecture, and cloud deployment.
+            </p>
+          </div>
+
+          <!-- Education -->
+          <div class="res-section">
+            <h2 class="res-section-title">Education</h2>
+            <div class="res-item">
+              <div class="res-item-head">
+                <span class="res-item-title">B.E. in Computer Science and Engineering</span>
+                <span class="res-item-meta">2024 – Present • CGPA: [8.5] / 10</span>
+              </div>
+              <div class="res-item-sub">
+                Maratha Mandal's Engineering College, Belagavi (Visvesvaraya Technological University)
+              </div>
+            </div>
+
+            <div class="res-item">
+              <div class="res-item-head">
+                <span class="res-item-title">Pre-University Course (PUC / Class XII)</span>
+                <span class="res-item-meta">Completed 2024 • Percentage: 91.83%</span>
+              </div>
+              <div class="res-item-sub">
+                Department of Pre-University Education, Karnataka
+              </div>
+            </div>
+
+            <div class="res-item">
+              <div class="res-item-head">
+                <span class="res-item-title">SSLC (Class X)</span>
+                <span class="res-item-meta">Completed 2022 • Percentage: [97.28%]</span>
+              </div>
+              <div class="res-item-sub">
+                [Govenment High School,Nipanal], Karnataka Secondary Education Examination Board
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div class="res-section">
+            <h2 class="res-section-title">Technical Skills</h2>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5 &amp; CSS3</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">Python &amp; Flask</span>
+              <span class="skill-tag">Gemini API &amp; AI Agents</span>
+              <span class="skill-tag">SQL &amp; Database Design</span>
+              <span class="skill-tag">Git &amp; Cloud Deployment</span>
+              <span class="skill-tag">UI/UX &amp; UML Modeling</span>
+            </div>
+          </div>
+
+          <!-- Projects -->
+          <div class="res-section">
+            <h2 class="res-section-title">Key Projects</h2>
+            <div class="res-item">
+              <div class="res-item-head">
+                <span class="res-item-title">BriefReady — AI Project Intelligence</span>
+                <span class="res-item-meta">HTML, CSS, JavaScript, Python, Flask</span>
+              </div>
+              <ul class="res-bullets">
+                <li>Built an AI-powered project brief analyzer with Team Techsphere that evaluates scope clarity, identifies gaps, and generates structured action plans.</li>
+                <li>Designed animated UI transitions, a dedicated results workspace, and deployed the web application to production.</li>
+              </ul>
+            </div>
+
+            <div class="res-item">
+              <div class="res-item-head">
+                <span class="res-item-title">Vani Dispatch — Emergency Report &amp; Triage System</span>
+                <span class="res-item-meta">System Architecture, UML, SQL, Python</span>
+              </div>
+              <ul class="res-bullets">
+                <li>Architected end-to-end use-case workflows for citizen report submission, administrator dashboard analytics, and incident status tracking.</li>
+                <li>Designed a 13-field relational <code>emergency_reports</code> schema supporting automated classification, severity assessment, and department routing.</li>
+              </ul>
+            </div>
+
+            <div class="res-item">
+              <div class="res-item-head">
+                <span class="res-item-title">Inbox &amp; Calendar AI Triage Workflow</span>
+                <span class="res-item-meta">Python, AI Agent Workflows</span>
+              </div>
+              <ul class="res-bullets">
+                <li>Developed an intelligent productivity workflow to prioritize incoming messages and streamline calendar scheduling tasks.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Hackathons & Achievements -->
+          <div class="res-section">
+            <h2 class="res-section-title">Hackathons &amp; Achievements</h2>
+            <ul class="res-bullets">
+              <li><strong>CodeEncoders Hackathon (Dec 2026):</strong> Qualified for Round 2 with Team Techsphere among the top 300 teams out of 1,000+ participants for BriefReady.</li>
+              <li><strong>Agentware 2026 Hackathon (Nov 2026):</strong> Built and submitted an AI productivity solution in the Inbox &amp; Calendar track.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- Back & Download Resume Buttons below Resume -->
+      <div class="cta-row">
+        <button type="button" class="btn-secondary" onclick="switchView('biodata')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back</span>
+        </button>
+
+        <button type="button" class="btn-primary" id="pdf-btn" onclick="downloadPDF()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span id="pdf-btn-text">Download Resume</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
